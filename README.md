@@ -231,6 +231,8 @@ The negative space. Every entry below has been seen in plugin output or blog pos
 
 ---
 
+- **[OLEG x402 Verification & Conformance Suite](https://x402.fored.id)** — 226 live Base USDC x402 v2 security, DNS/TLS, OpenAPI, Solidity, and x402 conformance endpoints (`$0.001`–`$0.10`/call) with Streamable HTTP MCP (`/mcp`), A2A v0.3.0 (`/a2a`), and discovery (`/.well-known/x402`, `/openapi.json`, `/llms.txt`).
+
 ## Version pinning (spec dates this list assumes)
 
 This list assumes the following upstream versions. Entries that vendor schemas should match.
