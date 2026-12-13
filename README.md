@@ -228,6 +228,7 @@ The negative space. Every entry below has been seen in plugin output or blog pos
 - [`@xpaysh/conformance-fixtures`](https://www.npmjs.com/package/@xpaysh/conformance-fixtures) — golden ACP + UCP request/response payloads cross-validating against canonical schemas via Ajv.
 - [`@xpaysh/storefront-audit`](https://www.npmjs.com/package/@xpaysh/storefront-audit) — `ac-doctor` CLI; audits a live storefront for the discovery surface above.
 - [`@xpaysh/lint-wellknowns`](https://www.npmjs.com/package/@xpaysh/lint-wellknowns) — CI linter; fails builds emitting the "files to not emit" list above.
+- [Holosol Verifiable x402 Arena & SuperRPC](https://github.com/staccDOTsol/holosol-iaas) — open-source x402 v2 multi-chain RPC, hosted Streamable HTTP MCP (`https://holosol.xyz/mcp`, `https://ftl.holosol.xyz/mcp`), and cross-origin verifiable EV allocation directory (`https://holosol.xyz/api/x402/arena`) settling USDC on Solana and Base with zero API keys.
 
 ---
 
