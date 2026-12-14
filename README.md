@@ -163,7 +163,7 @@ Platforms without a current entry (OpenCart, Shopware, Spree, Sylius, nopCommerc
 | [Universal-Commerce-Protocol/ucp-schema](https://github.com/Universal-Commerce-Protocol/ucp-schema) | Schema validator | UCP | Rust | UCP TSC *(official)* |
 | [Universal-Commerce-Protocol/samples](https://github.com/Universal-Commerce-Protocol/samples) | Sample agents + merchants | UCP | mixed | UCP TSC *(official)* |
 | [Universal-Commerce-Protocol/conformance](https://github.com/Universal-Commerce-Protocol/conformance) | Conformance suite | UCP | mixed | UCP TSC *(official)* |
-| [omarelmenoufy/pricemend-examples](https://github.com/omarelmenoufy/pricemend-examples) | Post-purchase provider for agents: return deadlines, receipt parsing, price-adjustment claims, card dispute checks; UCP + SDKs | UCP, MCP | Python, TypeScript | Pricemend |
+| [omarelmenoufy/pricemend-examples](https://github.com/omarelmenoufy/pricemend-examples) | Post-purchase infrastructure: SKU checkout guardrails, UCP/ACP actions, Visa CE 3.0 bundles, receipt HTML claims, underwriting, EU disclosures (24 MCP tools + SDKs) | UCP, ACP, MCP | Python, TypeScript | Pricemend |
 | [xpaysh/agentic-commerce-plugin-template](https://github.com/xpaysh/agentic-commerce-plugin-template) | Monorepo template | ACP, UCP, AP2 | TypeScript | xpaysh |
 
 ## Maintainer's npm packages
