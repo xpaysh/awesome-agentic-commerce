@@ -181,6 +181,7 @@ These sit *below* the commerce protocols. Any commerce protocol can plug into an
 | **x402** | HTTP 402 native | stablecoin onchain, ~seconds | agent micropayments, low-friction stablecoin | [x402.org](https://x402.org) |
 | **Cards (direct)** | PSP APIs | T+1+ | high-value consumer checkout, existing PSP relationship | Stripe / Adyen / Braintree / Checkout.com |
 | **Stablecoin direct** | Onchain primitives | onchain | programmatic settlement without a payments protocol | Bridge / Tempo / Privy |
+| **[Openfort Agent Wallets](https://www.openfort.io/solutions/ai-agents)** | Policy-bound agent wallets (x402 + MPP) | onchain, ~seconds | autonomous agent wallets with TEE keys, spend limits, and gasless x402/MPP settlement | [openfort.io/docs](https://www.openfort.io/docs/products/server/workflows/agentic-wallets) |
 
 xpay✦ operates an x402 facilitator listed on [x402.org](https://x402.org): [facilitator.xpay.sh](https://www.xpay.sh/x402-facilitators/xpay/).
 
